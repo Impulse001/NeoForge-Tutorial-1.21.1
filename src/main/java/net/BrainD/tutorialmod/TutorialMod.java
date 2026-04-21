@@ -1,7 +1,7 @@
 package net.BrainD.tutorialmod;
 
 import net.BrainD.tutorialmod.block.ModBlock;
-import net.BrainD.tutorialmod.item.ModCreativeModeTabs.ModCreativeModeTabs;
+import net.BrainD.tutorialmod.item.ModCreativeModeTabs;
 import net.BrainD.tutorialmod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;

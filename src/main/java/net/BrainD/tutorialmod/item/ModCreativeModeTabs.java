@@ -1,8 +1,7 @@
-package net.BrainD.tutorialmod.item.ModCreativeModeTabs;
+package net.BrainD.tutorialmod.item;
 
 import net.BrainD.tutorialmod.TutorialMod;
 import net.BrainD.tutorialmod.block.ModBlock;
-import net.BrainD.tutorialmod.item.ModItems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -23,6 +22,7 @@ public class ModCreativeModeTabs {
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModItems.BISMUTH);
                         output.accept(ModItems.RAW_BISMUTH);
+                        output.accept(ModItems.CHISEL);
                     })
                     .build());
     public static final Supplier<CreativeModeTab> BISMUTH_BLOCK_TAB = CREATIVE_MODE_TAB.register("bismuth_blocks_tab",
@@ -33,6 +33,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlock.BISMUTH_BLOCK);
                         output.accept(ModBlock.BISMUTH_ORE);
                         output.accept(ModBlock.BISMUTH_DEEPSLATE_ORE);
+                        output.accept(ModBlock.MAGIC_BLOCK);
                     })
                     .build());
 
